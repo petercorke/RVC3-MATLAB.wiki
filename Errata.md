@@ -1,0 +1,1 @@
+This page contains error and clarifications for the book. To create errata please post an Issue on Github and use the errata template.
