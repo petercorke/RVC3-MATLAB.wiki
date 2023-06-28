@@ -1,3 +1,8 @@
+
+![Peter, Remo and Witek at MathWorks Lakeside campus, June 2023](https://github.com/petercorke/RVC3-MATLAB/assets/11801682/1d6144e5-197c-4c18-bac2-51cc31d5dbaf)
+_Peter, Remo and Witek at MathWorks Lakeside campus, June 2023_
+
+
 **Peter Corke** is a robotics educator and researcher.  He is known for his work in vision-based control and field robotics, as well as open-source robotics software and educational resources such as the QUT Robot Academy.  He is a distinguished professor at the Queensland University of Technology, technical advisor to several robotics companies, has been a consultant to MathWorks and spent a sabbatical at MathWorks in 2018. He was the Australian University Teacher of the Year in 2017 and is a fellow of the IEEE, the Australian Academy of Technology and Engineering, and the Australian Academy of Science. He holds a B.Eng and M.Eng.Sci. in electrical engineering, and PhD in mechanical engineering, all from the University of Melbourne.
 
 **Witold Jachimczyk** manages the Computer Vision and Automated Driving development teams at  MathWorks. He worked on the Image Processing Toolbox™ prior to leading the development of Computer Vision Toolbox™ and Automated Driving Toolbox™. Before MathWorks, he worked at Data Translation developing machine vision software and at Polaroid on embedded systems. Witek holds a B.S. and an M.S. in electrical engineering from Worcester Polytechnic Institute.
