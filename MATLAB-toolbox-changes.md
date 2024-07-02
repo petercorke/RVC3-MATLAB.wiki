@@ -1,5 +1,7 @@
 # Migrating from RVC2 to RVC3
 
+RVC3 uses, as much as possible, MATLAB supported tooling. Many functions used are from MATLAB 23a and later releases.  A small number of functions still have no MATLAB equivalents and provided in the [RVC3 Toolbox](https://github.com/petercorke/RVC3-MATLAB/wiki/Relationship-to-the-old-Robotics-Toolbox-for-MATLAB).
+
 ## Utility functions
 
 | RVC2 function | MathWorks replacement | RVC3 toolbox | Notes |
