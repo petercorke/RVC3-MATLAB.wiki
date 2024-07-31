@@ -41,8 +41,8 @@ RVC3 uses, as much as possible, MATLAB supported tooling. Many functions used ar
 | plot_poly | | plotpoly | An alternative in MATLAB is [polyshape/plot](https://www.mathworks.com/help/matlab/ref/polyshape.plot.html) |
 | Plucker | | Plucker | |
 | Quaternion | [quaternion](https://www.mathworks.com/help/robotics/ref/quaternion.html) | | methods are different |
-| r2t | [se3](https://www.mathworks.com/help/robotics/ref/se3.html) and [rotm2tform]() | | |
-| rt2tr | [se3](https://www.mathworks.com/help/robotics/ref/se3.html) and [rotm2tform]() | | `rt2tr(R,t) ~ se3(R,t)` |
+| r2t | [se3](https://www.mathworks.com/help/robotics/ref/se3.html) and [rotm2tform](https://www.mathworks.com/help/robotics/ref/rotm2tform.html) | | |
+| rt2tr | [se3](https://www.mathworks.com/help/robotics/ref/se3.html) and [rotm2tform](https://www.mathworks.com/help/robotics/ref/rotm2tform.html) | | `rt2tr(R,t) ~ se3(R,t)` |
 | rot2 | | rotm2d | |
 | rotx | | rotmx | |
 | roty | | rotmy | |
