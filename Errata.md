@@ -11,3 +11,17 @@ This is the insertion Jacobian for the SLAM case, not the landmark-only case as 
 ```
 
 For the SLAM case (6.22) applies using the definition of $`{\bf G}_x`$ from (6.27).
+
+### Appendix C1.4.1, page 723
+
+There's an error in the third code snippet on the page
+```
+x = inv(sqrtm(E))*y;
+plot(x(:,1),x(:,2));
+```
+should be
+```
+x = inv(sqrtm(E))*y;
+clf; plot(x(1,:),x(2,:));
+```
+because the arrays `x` and `y` are both 2x50, ie. each column is a point.
