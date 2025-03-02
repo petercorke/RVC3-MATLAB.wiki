@@ -12,7 +12,7 @@ This is the insertion Jacobian for the SLAM case, not the landmark-only case as 
 
 For the SLAM case (6.22) applies using the definition of $`{\bf G}_x`$ from (6.27).
 
-### Chapter 13, page 562, (13.3.1)
+### Chapter 13, page 566, (13.3.1)
 
 The equation for $\phi$ should be
 ```math
@@ -20,7 +20,7 @@ The equation for $\phi$ should be
 ```
 to match the x- and y-axis conventions shown in Fig. 13.16.  That error has also been fixed in the code (pushed to GH 2025-03-02 commit 7af0aa414b150cd39973e7d18fa25d7868f27cc8).
 
-### Chapter 13, page 564, (13.3.2)
+### Chapter 13, page 569, (13.3.2)
 
 The equation for $\theta$ should be
 ```math
