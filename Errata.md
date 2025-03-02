@@ -12,6 +12,25 @@ This is the insertion Jacobian for the SLAM case, not the landmark-only case as 
 
 For the SLAM case (6.22) applies using the definition of $`{\bf G}_x`$ from (6.27).
 
+### Chapter 13, page 562, (13.3.1)
+
+The equation for $\phi$ should be
+```math
+\phi = \tan^{-1} \frac{-Y}{X}
+```
+to match the x- and y-axis conventions shown in Fig. 13.16.  That error has also been fixed in the code (pushed to GH 2025-03-02 commit 7af0aa414b150cd39973e7d18fa25d7868f27cc8).
+
+### Chapter 13, page 564, (13.3.2)
+
+The equation for $\theta$ should be
+```math
+\theta = \tan^{-1} \frac{Z}{\sqrt{X^2+Y^2}} + \frac{\pi}{2}
+```
+Unfortunately, the code implementation for $\theta$ within `CatadioptricCamera.project_point()` has a different error.  Correcting that code error (pushed to GH 2025-03-02 commit 7af0aa414b150cd39973e7d18fa25d7868f27cc8) we get an alternative version of Fig 13.20.  This version exhibits much more distortion because the cube is quite close to the camera.
+
+![fig13_20](https://github.com/user-attachments/assets/ed559a77-74ee-4d8c-951a-7b49d954b268)
+
+
 ### Appendix C1.4.1, page 723
 
 There's an error in the third code snippet on the page
