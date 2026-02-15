@@ -13,6 +13,13 @@ This is the insertion Jacobian for the SLAM case, not the landmark-only case as 
 
 For the SLAM case (6.22) applies using the definition of $`{\bf G}_x`$ from (6.27).
 
+## Chapter 7
+
+### page 299-300 [Issue #15](https://github.com/petercorke/RVC3-python/issues/15)
+The `eval` method for symbolic expressions has been deprecated, and the `double` method should be used instead.
+
+This appears three times in the final two code snippets of this section.
+
 ## Chapter 13
 
 ### page 471, (11.5.2) [Issue #7](https://github.com/petercorke/RVC3-python/issues/7)
