@@ -1,6 +1,7 @@
 This page contains error and clarifications for the book. To create errata please post an Issue on Github and use the errata template.
 
-### Chapter 6, page 233, (6.22) [Issue #15](https://github.com/petercorke/RVC3-python/issues/15)
+## Chapter 6
+### page 233, (6.22) [Issue #15](https://github.com/petercorke/RVC3-python/issues/15)
 
 This is the insertion Jacobian for the SLAM case, not the landmark-only case as it should be.  For the landmark-only case the Jacobian is
 ```math
@@ -12,7 +13,15 @@ This is the insertion Jacobian for the SLAM case, not the landmark-only case as 
 
 For the SLAM case (6.22) applies using the definition of $`{\bf G}_x`$ from (6.27).
 
-### Chapter 13, page 566, (13.3.1)
+## Chapter 13
+
+### page 471, (11.5.2) [Issue #7](https://github.com/petercorke/RVC3-python/issues/7)
+
+The function `vision.LocalMaximaFinder` has been [deprecated and removed](https://au.mathworks.com/help/vision/ref/vision.localmaximafinder-system-object.html from MATLAB 2024a.  Use `imregionalmax` instead, but the arguments and return are quite different.
+
+For more details see the errata for Appendix J.2 below.
+
+### page 566, (13.3.1)
 
 The equation for $\phi$ should be
 ```math
@@ -44,3 +53,31 @@ x = inv(sqrtm(E))*y;
 clf; plot(x(1,:),x(2,:));
 ```
 because the arrays `x` and `y` are both 2x50, ie. each column is a point.
+
+### Appendix J.2, page 765 [Issue #7](https://github.com/petercorke/RVC3-python/issues/7)
+
+The function `vision.LocalMaximaFinder` has been [deprecated and removed](https://au.mathworks.com/help/vision/ref/vision.localmaximafinder-system-object.html from MATLAB 2024a.  Use `imregionalmax` instead, but the arguments and return are quite different.
+
+```
+>> LMaxFinder = vision.LocalMaximaFinder(MaximumNumLocalMaxima=3, ...
+>>   NeighborhoodSize=[3 3],Threshold=0);
+>> LMaxFinder(z)
+ans =
+3 x 2 uint32 matrix
+ 3     4
+ 5     2
+ 5     4
+```
+
+becomes
+
+```
+>> [row,col] = ind2sub(size(z), find(imregionalmax(z)))
+row =
+     4
+     2
+col =
+     3
+     5
+```
+which finds only 2 of the maxima, compared to the previous 3.  Maxim
