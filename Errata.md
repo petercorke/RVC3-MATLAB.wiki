@@ -20,6 +20,25 @@ The `eval` method for symbolic expressions has been deprecated, and the `double`
 
 This appears three times in the final two code snippets of this section.
 
+## Chapter 8
+
+### page 334 [Issue #18](https://github.com/petercorke/RVC3-python/issues/18)
+
+This book uses the spatial velocity convention $(\omega, v)$ so the last equation on the page is wrong and should be:
+
+$$
+\mathbf{J}_a(\boldsymbol{q}) = \begin{pmatrix}
+		\mathbf{A}^{-1}(\boldsymbol{\varGamma}) & \mathbf{0}_{3\times 3} \cr
+                \mathbf{0}_{3\times 3} & \mathbf{1}_{3\times 3} \cr
+	\end{pmatrix} \mathbf{J}(\boldsymbol{q})
+$$
+
+and the following code snippet is also in error, and should be:
+
+```
+>> Ja = [inv(A) zeros(3); zeros(3) ones(3)]*J;
+```
+
 ## Chapter 13
 
 ### page 471, (11.5.2) [Issue #7](https://github.com/petercorke/RVC3-python/issues/7)
