@@ -39,6 +39,20 @@ and the following code snippet is also in error, and should be:
 >> Ja = [inv(A) zeros(3); zeros(3) ones(3)]*J;
 ```
 
+## Chapter 9 
+
+### page 381-2 [Issue #20](https://github.com/petercorke/RVC3-python/issues/20)
+
+There is an inconsistency between the Simulink system shown in Fig. 9.21 and the equation (9.16).  The former computes $\boldsymbol{g}(\cdot)$ and $\mathbf{C}(\cdot)$ from the actual joint coordinates and velocity (the ``Config`` input to the ``Inverse Dynamics`` block), while the latter uses the demanded joint coordinates and velocity.  In both cases, $\mathbf{M}(\cdot)$ is computed from the actual joint coordinates.
+
+There are some interesting and practical real-world considerations involved in choosing to whether we would use actual (measured) or the demanded values of $\boldsymbol{q}$ and $\dot{\boldsymbol{q}}$:
+
+1. If the robot controller is doing a good job then the difference between actual and demand is small.
+2. Using actual joint angles to compute $\boldsymbol{g}(\cdot)$, $\mathbf{C}(\cdot)$, and $\mathbf{M}(\cdot)$ adds delay since those calculations can't be started until the joint angles find their way into the controller.  Using demand eliminates that delay.
+3. Velocity estimation from encoders is not straightforward and introduces noise.  The demand signal from the motion planner will be smoother.
+
+In addition, the dynamic coefficients $\boldsymbol{g}(\cdot)$, $\mathbf{C}(\cdot)$, and $\mathbf{M}(\cdot)$ will not change significantly from one sample period to the next.  A common "trick" in the early days of robot dynamic control was to compute those coefficients at a much lower rate in a background process.  This retained almost all of the benefit of rigid-body dynamic compensation at much lower computational cost.  The ZOH block ``Tfb`` in Fig. 9.21 is performing this "trick" which makes the difference between using actual or demanded values of $\boldsymbol{q}$ and $\dot{\boldsymbol{q}}$ fairly moot.
+
 ## Chapter 13
 
 ### page 471, (11.5.2) [Issue #7](https://github.com/petercorke/RVC3-python/issues/7)
