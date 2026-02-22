@@ -53,7 +53,7 @@ There are some interesting and practical real-world considerations involved in c
 
 In addition, the dynamic coefficients $\boldsymbol{g}(\cdot)$, $\mathbf{C}(\cdot)$, and $\mathbf{M}(\cdot)$ will not change significantly from one sample period to the next.  A common "trick" in the early days of robot dynamic control was to compute those coefficients at a much lower rate in a background process.  This retained almost all of the benefit of rigid-body dynamic compensation at much lower computational cost.  The ZOH block ``Tfb`` in Fig. 9.21 is performing this "trick" which makes the difference between using actual or demanded values of $\boldsymbol{q}$ and $\dot{\boldsymbol{q}}$ fairly moot.
 
-## Chapter 13
+## Chapter 11
 
 ### page 471, (11.5.2) [Issue #7](https://github.com/petercorke/RVC3-python/issues/7)
 
